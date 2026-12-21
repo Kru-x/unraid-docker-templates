@@ -14,7 +14,7 @@ Use MariaDB (recommended) or Mysql as the external database.</Overview>
   <Category>Other: Network:Web Status:Stable</Category>
   <WebUI>http://[IP]:[PORT:80]/</WebUI>
   <TemplateURL/>
-  <Icon>https://s.w.org/style/images/about/WordPress-logotype-wmark.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Kru-x/unraid-docker-templates/master/images/wordpress-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
